@@ -1,0 +1,12 @@
+{
+  "id": "survivor",
+  "name": "Survivor Contestants",
+  "description": "A single-page reference on U.S. Survivor (seasons 1–49): charts of estimated education by season, most common occupations and education tiers, repeat-player/reality crossovers, plus a searchable, filterable contestant explorer.",
+  "category": "standalone",
+  "tech": ["single-file HTML", "vanilla JS/CSS", "GitHub Pages"],
+  "status": { "prod": "live", "dev": "live" },
+  "deploy": {
+    "prod": { "url": "https://survivor.dabrewer.dev/" },
+    "dev": { "url": "https://survivor.dabrewer.dev/dev/" }
+  }
+}
